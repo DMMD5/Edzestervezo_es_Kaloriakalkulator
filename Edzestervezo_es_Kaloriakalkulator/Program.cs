@@ -74,6 +74,36 @@ namespace Edzestervezo_es_Kaloriakalkulator
             }
 
 
+            if (cel == 1)
+            {
+                hossz = 45;
+                kaloria = 0.12;
+            }
+            else if (cel == 2)
+            {
+                hossz = 40;
+                kaloria = 0.10;
+            }
+            else
+            {
+                hossz = 30;
+                kaloria = 0.15;
+            }
+
+
+            int napok = 0;
+            string napok_bekeres = "";
+
+            while (true)
+            {
+                Console.Write("Hány napot szeretne edzeni a héten (1-7): ");
+                napok_bekeres = Console.ReadLine();
+                if (int.TryParse(napok_bekeres, out napok) && napok >= 1 && napok <= 7)
+                {
+                    break;
+                }
+                Console.WriteLine("1 és 7 közötti számot adjon meg!");
+            }
 
         }
     }
