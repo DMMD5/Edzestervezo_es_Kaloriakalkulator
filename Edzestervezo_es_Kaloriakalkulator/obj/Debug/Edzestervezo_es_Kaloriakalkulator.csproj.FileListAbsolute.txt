@@ -1,0 +1,7 @@
+C:\Dorián\2025-2026\C#\Edzestervezo_es_Kaloriakalkulator\Edzestervezo_es_Kaloriakalkulator\bin\Debug\Edzestervezo_es_Kaloriakalkulator.exe.config
+C:\Dorián\2025-2026\C#\Edzestervezo_es_Kaloriakalkulator\Edzestervezo_es_Kaloriakalkulator\bin\Debug\Edzestervezo_es_Kaloriakalkulator.exe
+C:\Dorián\2025-2026\C#\Edzestervezo_es_Kaloriakalkulator\Edzestervezo_es_Kaloriakalkulator\bin\Debug\Edzestervezo_es_Kaloriakalkulator.pdb
+C:\Dorián\2025-2026\C#\Edzestervezo_es_Kaloriakalkulator\Edzestervezo_es_Kaloriakalkulator\obj\Debug\Edzestervezo_es_Kaloriakalkulator.csproj.AssemblyReference.cache
+C:\Dorián\2025-2026\C#\Edzestervezo_es_Kaloriakalkulator\Edzestervezo_es_Kaloriakalkulator\obj\Debug\Edzestervezo_es_Kaloriakalkulator.csproj.CoreCompileInputs.cache
+C:\Dorián\2025-2026\C#\Edzestervezo_es_Kaloriakalkulator\Edzestervezo_es_Kaloriakalkulator\obj\Debug\Edzestervezo_es_Kaloriakalkulator.exe
+C:\Dorián\2025-2026\C#\Edzestervezo_es_Kaloriakalkulator\Edzestervezo_es_Kaloriakalkulator\obj\Debug\Edzestervezo_es_Kaloriakalkulator.pdb

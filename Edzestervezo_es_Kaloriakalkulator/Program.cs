@@ -105,6 +105,51 @@ namespace Edzestervezo_es_Kaloriakalkulator
                 Console.WriteLine("1 és 7 közötti számot adjon meg!");
             }
 
+
+            int[] erossegek = new int[napok];
+            for (int i = 0; i < napok; i++)
+            {
+                string szint_bekeres = "";
+                int szint = 0;
+                while (true)
+                {
+                    Console.Write($"Adja meg a(z) {i + 1}. nap erősségi szintjét (1-5): ");
+                    szint_bekeres = Console.ReadLine();
+                    if (int.TryParse(szint_bekeres, out szint) && szint >= 1 && szint <= 5)
+                    {
+                        erossegek[i] = szint;
+                        break;
+                    }
+                    Console.WriteLine("1 és 5 köztötti számot adjon meg!");
+                }
+            }
+
+
+
+
+            double heti_edzes = 0;
+            for (int i = 0; i < napok; i++)
+            {
+                double napi_edzes = hossz * (1 + 0.1 * erossegek[i]);
+                heti_edzes += napi_edzes;
+            }
+
+
+            double kaloriamennyiseg = testsuly * heti_edzes * kaloria;
+
+            Console.WriteLine();
+            Console.WriteLine("......................................................");
+
+            Console.WriteLine($"Név: {vezeteknev} {keresztnev}");
+
+            Console.WriteLine($"Cél: {celok[cel - 1]}");
+
+            Console.WriteLine($"Heti edzésidő: {heti_edzes:F2} perc");
+
+            Console.WriteLine($"Heti elégetett kalória: {kaloriamennyiseg:F2} kcal");
+
+
+            Console.ReadKey();
         }
     }
 }
